@@ -1,0 +1,14 @@
+{
+  "name": "opsqa-skills",
+  "owner": { "name": "Agentlaunchkit" },
+  "metadata": { "description": "Agent skills that turn public GitHub signals into a release checklist, a test triage, and a CI failure report", "version": "0.1.0" },
+  "plugins": [
+    {
+      "name": "opsqa",
+      "description": "release-checklist, test-triage and ci-failure: go/no-go, named test failures, and a classified CI step from real GitHub facts",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/release-checklist", "./skills/test-triage", "./skills/ci-failure"]
+    }
+  ]
+}

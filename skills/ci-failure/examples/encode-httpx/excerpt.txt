@@ -1,0 +1,59 @@
+=================================== FAILURES ===================================
+_______________________ test_httpcore_exception_mapping ________________________
+
+server = <tests.conftest.TestServer object at 0x7b751e5fc980>
+
+    def test_httpcore_exception_mapping(server: TestServer) -> None:
+        """
+        HTTPCore exception mapping works as expected.
+        """
+        impossible_port = 123456
+        with pytest.raises(httpx.ConnectError):
+>           httpx.get(server.url.copy_with(port=impossible_port))
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_exceptions.py:45: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+httpx/_urls.py:340: in copy_with
+    return URL(self, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+httpx/_urls.py:119: in __init__
+    self._uri_reference = url._uri_reference.copy_with(**kwargs)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+httpx/_urlparse.py:198: in copy_with
+    return urlparse("", **defaults)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+httpx/_urlparse.py:321: in urlparse
+    parsed_port: int | None = normalize_port(port, scheme)
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+port = '123456', scheme = 'http'
+
+    def normalize_port(port: str | int | None, scheme: str) -> int | None:
+        # From https://tools.ietf.org/html/rfc3986#section-3.2.3
+        #
+        # "A scheme may define a default port.  For example, the "http" scheme
+        # defines a default port of "80", corresponding to its reserved TCP
+        # port number.  The type of port designated by the port number (e.g.,
+        # TCP, UDP, SCTP) is defined by the URI scheme.  URI producers and
+        # normalizers should omit the port component and its ":" delimiter if
+        # port is empty or if its value would be the same as that of the
+        # scheme's default."
+        if port is None or port == "":
+            return None
+    
+        try:
+            port_as_int = int(port)
+        except ValueError:
+            raise InvalidURL(f"Invalid port: {port!r}")
+    
+        if port_as_int < 0 or port_as_int > 65535:
+>           raise InvalidURL(f"Invalid port: {port!r}")
+E           httpx.InvalidURL: Invalid port: '123456'
+
+httpx/_urlparse.py:414: InvalidURL
+=========================== short test summary info ============================
+SKIPPED [1] tests/client/test_auth.py:273: netrc files without a password are valid from Python >= 3.11
+================== 1 failed, 1419 passed, 1 skipped in 4.48s ===================
+##[error]Process completed with exit code 1.

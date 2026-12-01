@@ -1,0 +1,183 @@
+{
+  "repo": "encode/httpx",
+  "url": "https://github.com/encode/httpx",
+  "description": "A next generation HTTP client for Python. 🦋",
+  "default_branch": "master",
+  "stars": 15899,
+  "forks": 2016,
+  "license": "BSD-3-Clause",
+  "pushed_at": "2026-11-26T16:06:39Z",
+  "pushed_date": "Nov 26, 2026",
+  "latest_release": {
+    "tag_name": "0.29.0",
+    "name": "Version 0.29.0",
+    "published_at": "2026-11-26T15:14:12Z",
+    "published_date": "Nov 26, 2026",
+    "html_url": "https://github.com/encode/httpx/releases/tag/0.29.0",
+    "draft": false,
+    "prerelease": false
+  },
+  "commits_since_release": {
+    "ahead_by": 1,
+    "behind_by": 0,
+    "html_url": "https://github.com/encode/httpx/compare/0.29.0...master",
+    "commits": [
+      {
+        "sha": "e347fb5e93",
+        "message": "Fix Python version in publish.yml (#3872)",
+        "date": "Nov 26, 2026"
+      }
+    ],
+    "visible": "ok"
+  },
+  "default_branch_ci": {
+    "visible": "ok",
+    "workflows": [
+      {
+        "name": "Publish",
+        "path": ".github/workflows/publish.yml",
+        "html_url": "https://github.com/encode/httpx/blob/master/.github/workflows/publish.yml"
+      },
+      {
+        "name": "Test Suite",
+        "path": ".github/workflows/test-suite.yml",
+        "html_url": "https://github.com/encode/httpx/blob/master/.github/workflows/test-suite.yml"
+      }
+    ],
+    "latest_push_run": {
+      "id": 45852848438,
+      "name": "Test Suite",
+      "conclusion": "success",
+      "html_url": "https://github.com/encode/httpx/actions/runs/45852848438",
+      "head_sha": "e347fb5e93",
+      "created_at": "2026-11-26T15:49:16Z",
+      "created_date": "Nov 26, 2026",
+      "path": ".github/workflows/test-suite.yml"
+    }
+  },
+  "open_issues_excluding_prs": {
+    "total": 63,
+    "visible": "ok",
+    "items": [
+      {
+        "number": 3781,
+        "title": "ADD PROXY _DICT SUPPORT into this latest HTTPX",
+        "html_url": "https://github.com/encode/httpx/issues/3781",
+        "labels": [],
+        "created_at": "2026-02-25T23:44:31Z",
+        "created_date": "Feb 25, 2026"
+      },
+      {
+        "number": 3734,
+        "title": "The `create_ssl_context()` call can consume a lot of memory",
+        "html_url": "https://github.com/encode/httpx/issues/3734",
+        "labels": [],
+        "created_at": "2025-12-18T22:23:59Z",
+        "created_date": "Dec 18, 2025"
+      },
+      {
+        "number": 3728,
+        "title": "RuntimeError: Attempted to exit a cancel scope that isn't the current tasks's current cancel scope",
+        "html_url": "https://github.com/encode/httpx/issues/3728",
+        "labels": [],
+        "created_at": "2025-12-15T02:33:12Z",
+        "created_date": "Dec 15, 2025"
+      },
+      {
+        "number": 3713,
+        "title": "Getting SSL: WRONG_VERSION_NUMBER randomly. A restart resolves for a couple of days.",
+        "html_url": "https://github.com/encode/httpx/issues/3713",
+        "labels": [],
+        "created_at": "2025-11-25T21:04:14Z",
+        "created_date": "Nov 25, 2025"
+      },
+      {
+        "number": 3712,
+        "title": "MockTransport doesn't set the elapsed property",
+        "html_url": "https://github.com/encode/httpx/issues/3712",
+        "labels": [],
+        "created_at": "2025-11-24T20:53:59Z",
+        "created_date": "Nov 24, 2025"
+      }
+    ]
+  },
+  "open_bug_issues": {
+    "total": 1,
+    "visible": "ok",
+    "items": [
+      {
+        "number": 914,
+        "title": "Windows - Python 3.8+ raises \"RuntimeError: Event Loop is closed\" on exit.",
+        "html_url": "https://github.com/encode/httpx/issues/914",
+        "labels": [
+          "bug",
+          "concurrency/asyncio",
+          "external"
+        ],
+        "created_at": "2020-04-30T13:15:36Z",
+        "created_date": "Apr 30, 2020"
+      }
+    ]
+  },
+  "open_security_issues": {
+    "total": 0,
+    "visible": "ok",
+    "items": []
+  },
+  "open_pull_requests": {
+    "total": 107,
+    "visible": "ok",
+    "items": [
+      {
+        "number": 3885,
+        "title": "Add tests for uncovered branches in multipart, cookies, auth, and responses",
+        "html_url": "https://github.com/encode/httpx/pull/3885",
+        "labels": [],
+        "created_at": "2026-12-01T03:36:01Z",
+        "created_date": "Dec 1, 2026"
+      },
+      {
+        "number": 3883,
+        "title": "Raise InvalidURL for out-of-range ports",
+        "html_url": "https://github.com/encode/httpx/pull/3883",
+        "labels": [],
+        "created_at": "2026-11-29T20:33:08Z",
+        "created_date": "Nov 29, 2026"
+      },
+      {
+        "number": 3882,
+        "title": "Return a 500 response from WSGITransport when `raise_app_exceptions=False`",
+        "html_url": "https://github.com/encode/httpx/pull/3882",
+        "labels": [],
+        "created_at": "2026-11-29T01:33:41Z",
+        "created_date": "Nov 29, 2026"
+      },
+      {
+        "number": 3879,
+        "title": "Fall back to utf-8 when charset autodetection needs unread content",
+        "html_url": "https://github.com/encode/httpx/pull/3879",
+        "labels": [],
+        "created_at": "2026-11-28T02:58:42Z",
+        "created_date": "Nov 28, 2026"
+      },
+      {
+        "number": 3877,
+        "title": "Allow multipart requests with empty files mapping or sequence",
+        "html_url": "https://github.com/encode/httpx/pull/3877",
+        "labels": [],
+        "created_at": "2026-11-27T11:27:50Z",
+        "created_date": "Nov 27, 2026"
+      }
+    ]
+  },
+  "fetched_on": "Dec 1, 2026",
+  "fetched_on_iso": "2026-12-01T04:40:00Z",
+  "source": "GitHub REST API",
+  "verdict": "GO WITH RISKS",
+  "verdict_reasons": [
+    "1 open issue(s) labeled bug.",
+    "1 unreleased commit(s) on the default branch since 0.29.0.",
+    "Latest default-branch push CI succeeded (https://github.com/encode/httpx/actions/runs/45852848438).",
+    "No open issues labeled security or vulnerability."
+  ]
+}
