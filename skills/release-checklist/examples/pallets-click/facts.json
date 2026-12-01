@@ -1,0 +1,284 @@
+{
+  "repo": "pallets/click",
+  "url": "https://github.com/pallets/click",
+  "description": "Python composable command line interface toolkit",
+  "default_branch": "main",
+  "stars": 17853,
+  "forks": 2945,
+  "license": "BSD-3-Clause",
+  "pushed_at": "2026-11-16T17:03:40Z",
+  "pushed_date": "Nov 16, 2026",
+  "latest_release": {
+    "tag_name": "8.5.1",
+    "name": "8.5.1",
+    "published_at": "2026-11-06T17:38:44Z",
+    "published_date": "Nov 6, 2026",
+    "html_url": "https://github.com/pallets/click/releases/tag/8.5.1",
+    "draft": false,
+    "prerelease": false
+  },
+  "commits_since_release": {
+    "ahead_by": 28,
+    "behind_by": 0,
+    "html_url": "https://github.com/pallets/click/compare/8.5.1...main",
+    "commits": [
+      {
+        "sha": "831a687bc8",
+        "message": "Merge branch 'main' into stable",
+        "date": "Nov 6, 2026"
+      },
+      {
+        "sha": "dd149eb312",
+        "message": "Merge stable into main (#3910)",
+        "date": "Nov 6, 2026"
+      },
+      {
+        "sha": "e57387dc36",
+        "message": "Add Python 3.15 to the test matrix (#3909)",
+        "date": "Nov 6, 2026"
+      },
+      {
+        "sha": "fdb65f4809",
+        "message": "Add `context_settings` parameter to `CliRunner.invoke` (#3896)",
+        "date": "Nov 6, 2026"
+      },
+      {
+        "sha": "2e2fcd59e6",
+        "message": "Document Click UI scope and direction (#3898)",
+        "date": "Nov 6, 2026"
+      },
+      {
+        "sha": "8abb77a843",
+        "message": "Merge stable into main (#3911)",
+        "date": "Nov 6, 2026"
+      },
+      {
+        "sha": "7996a89c5a",
+        "message": "Help pages no longer break a line within a hyphenated word",
+        "date": "Nov 2, 2026"
+      },
+      {
+        "sha": "cad975587f",
+        "message": "The parameter receives an open file object, not a path",
+        "date": "Nov 12, 2026"
+      },
+      {
+        "sha": "a2b9b2f295",
+        "message": "Drop support for Python 3.10",
+        "date": "Nov 12, 2026"
+      },
+      {
+        "sha": "a46a95c733",
+        "message": "Help pages no longer break a line within a hyphenated word (#3902)",
+        "date": "Nov 12, 2026"
+      },
+      {
+        "sha": "8d0cd41bb5",
+        "message": "The parameter receives an open file object, not a path (#3918)",
+        "date": "Nov 12, 2026"
+      },
+      {
+        "sha": "e38188e9e2",
+        "message": "Drop support for Python 3.10 (#3920)",
+        "date": "Nov 12, 2026"
+      },
+      {
+        "sha": "8847720881",
+        "message": "Use `t.Self` and `catch_warnings()` filter arguments",
+        "date": "Nov 14, 2026"
+      },
+      {
+        "sha": "34e513b402",
+        "message": "Drop `Sentinel.__copy__` and `__deepcopy__`, test its `object()` values",
+        "date": "Nov 14, 2026"
+      },
+      {
+        "sha": "08b803cf32",
+        "message": "Python 3.11 cleanups (#3921)",
+        "date": "Nov 16, 2026"
+      }
+    ],
+    "visible": "ok"
+  },
+  "default_branch_ci": {
+    "visible": "ok",
+    "workflows": [
+      {
+        "name": "Lock inactive closed issues",
+        "path": ".github/workflows/lock.yaml",
+        "html_url": "https://github.com/pallets/click/blob/main/.github/workflows/lock.yaml"
+      },
+      {
+        "name": "Nightly tests",
+        "path": ".github/workflows/nightly.yaml",
+        "html_url": "https://github.com/pallets/click/blob/main/.github/workflows/nightly.yaml"
+      },
+      {
+        "name": "pre-commit",
+        "path": ".github/workflows/pre-commit.yaml",
+        "html_url": "https://github.com/pallets/click/blob/main/.github/workflows/pre-commit.yaml"
+      },
+      {
+        "name": "Publish",
+        "path": ".github/workflows/publish.yaml",
+        "html_url": "https://github.com/pallets/click/blob/main/.github/workflows/publish.yaml"
+      },
+      {
+        "name": "QualityRisk Bootstrap (Tests + Sonar)",
+        "path": ".github/workflows/qualityrisk_bootstrap.yaml",
+        "html_url": "https://github.com/pallets/click/blob/main/.github/workflows/qualityrisk_bootstrap.yaml"
+      },
+      {
+        "name": "Tests",
+        "path": ".github/workflows/tests.yaml",
+        "html_url": "https://github.com/pallets/click/blob/main/.github/workflows/tests.yaml"
+      },
+      {
+        "name": "GitHub Actions security analysis with zizmor",
+        "path": ".github/workflows/zizmor.yaml",
+        "html_url": "https://github.com/pallets/click/blob/main/.github/workflows/zizmor.yaml"
+      }
+    ],
+    "latest_push_run": {
+      "id": 43914309534,
+      "name": "Tests",
+      "conclusion": "success",
+      "html_url": "https://github.com/pallets/click/actions/runs/43914309534",
+      "head_sha": "08b803cf32",
+      "created_at": "2026-11-16T17:03:44Z",
+      "created_date": "Nov 16, 2026",
+      "path": ".github/workflows/tests.yaml"
+    }
+  },
+  "open_issues_excluding_prs": {
+    "total": 74,
+    "visible": "ok",
+    "items": [
+      {
+        "number": 3915,
+        "title": "PowerShell completion mangles Windows paths: arguments are split with POSIX rules",
+        "html_url": "https://github.com/pallets/click/issues/3915",
+        "labels": [],
+        "created_at": "2026-11-10T11:49:10Z",
+        "created_date": "Nov 10, 2026"
+      },
+      {
+        "number": 3914,
+        "title": "`show_envvar=True` Drops Environment Variable from Error Messages When Using `auto_envvar_prefix`",
+        "html_url": "https://github.com/pallets/click/issues/3914",
+        "labels": [],
+        "created_at": "2026-11-09T11:56:58Z",
+        "created_date": "Nov 9, 2026"
+      },
+      {
+        "number": 3847,
+        "title": "More private utilities that need to be marked and public api deprecated",
+        "html_url": "https://github.com/pallets/click/issues/3847",
+        "labels": [
+          "typing"
+        ],
+        "created_at": "2026-09-06T00:43:13Z",
+        "created_date": "Sep 6, 2026"
+      },
+      {
+        "number": 3840,
+        "title": "`click.edit` on Windows throws WinError 14001 or 87",
+        "html_url": "https://github.com/pallets/click/issues/3840",
+        "labels": [],
+        "created_at": "2026-09-05T13:49:09Z",
+        "created_date": "Sep 5, 2026"
+      },
+      {
+        "number": 3696,
+        "title": "Increasing utilities quality and documentation",
+        "html_url": "https://github.com/pallets/click/issues/3696",
+        "labels": [
+          "docs",
+          "typing"
+        ],
+        "created_at": "2026-07-16T20:45:19Z",
+        "created_date": "Jul 16, 2026"
+      }
+    ]
+  },
+  "open_bug_issues": {
+    "total": 0,
+    "visible": "ok",
+    "items": []
+  },
+  "open_security_issues": {
+    "total": 0,
+    "visible": "ok",
+    "items": []
+  },
+  "open_pull_requests": {
+    "total": 8,
+    "visible": "ok",
+    "items": [
+      {
+        "number": 3924,
+        "title": "Parser rewrite 2",
+        "html_url": "https://github.com/pallets/click/pull/3924",
+        "labels": [
+          "parsing"
+        ],
+        "created_at": "2026-11-19T07:21:30Z",
+        "created_date": "Nov 19, 2026"
+      },
+      {
+        "number": 3880,
+        "title": "Split `PAGER` and `EDITOR` with a Windows-specific `shlex` equivalent",
+        "html_url": "https://github.com/pallets/click/pull/3880",
+        "labels": [
+          "windows",
+          "shell completion"
+        ],
+        "created_at": "2026-09-24T15:09:01Z",
+        "created_date": "Sep 24, 2026"
+      },
+      {
+        "number": 3859,
+        "title": "Add pyrefly type checking",
+        "html_url": "https://github.com/pallets/click/pull/3859",
+        "labels": [
+          "typing"
+        ],
+        "created_at": "2026-09-08T14:24:45Z",
+        "created_date": "Sep 8, 2026"
+      },
+      {
+        "number": 3827,
+        "title": "Require a parameter name to be a non-keyword Python identifier",
+        "html_url": "https://github.com/pallets/click/pull/3827",
+        "labels": [
+          "docs",
+          "parsing",
+          "tests"
+        ],
+        "created_at": "2026-09-01T14:22:20Z",
+        "created_date": "Sep 1, 2026"
+      },
+      {
+        "number": 3412,
+        "title": "Add pyrefly type checking.",
+        "html_url": "https://github.com/pallets/click/pull/3412",
+        "labels": [
+          "typing",
+          "tests"
+        ],
+        "created_at": "2026-05-08T22:14:10Z",
+        "created_date": "May 8, 2026"
+      }
+    ]
+  },
+  "fetched_on": "Dec 1, 2026",
+  "fetched_on_iso": "2026-12-01T06:47:57Z",
+  "source": "GitHub REST API",
+  "verdict": "GO WITH RISKS",
+  "verdict_reasons": [
+    "28 unreleased commit(s) on the default branch since 8.5.1.",
+    "Latest default-branch push CI succeeded (https://github.com/pallets/click/actions/runs/43914309534).",
+    "No open issues labeled security or vulnerability.",
+    "No open issues labeled bug."
+  ]
+}

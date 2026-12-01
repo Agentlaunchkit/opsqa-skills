@@ -37,4 +37,4 @@ The script does not inspect private branch-protection rules or secret scans it c
 - Do not invent coverage percentages, "required checks," or severity for unlabeled issues.
 
 ## Examples
-See `examples/encode-httpx/` for a real checklist generated from [encode/httpx](https://github.com/encode/httpx) on Dec 1, 2026, with the facts.json that produced it.
+See `examples/encode-httpx/` and `examples/pallets-click/` for real checklists generated from [encode/httpx](https://github.com/encode/httpx) and [pallets/click](https://github.com/pallets/click) on Dec 1, 2026, each with the facts.json that produced it.
